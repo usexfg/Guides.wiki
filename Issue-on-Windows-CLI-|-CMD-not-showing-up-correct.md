@@ -1,4 +1,4 @@
-# Issue on Windows CLI | CMD not showing correct 
+# Issue on Windows CLI | CMD not showing up correct 
 
 _thanks for this fix go to fangofan#2691 and Sushi+TMC#9835 for reporting and finding/posting  the solution !_
 
