@@ -1,6 +1,7 @@
 # Issue on Windows CLI | CMD not showing correct 
 
 _thanks for this fix go to fangofan#2691 and Sushi+TMC#9835 for reporting and finding posting the solution !_
+
 _join us on [join Discord](https://discord.gg/RbbTvPqZ55)_
 
 Windows CLI does not showup  correct special chars like:
@@ -23,4 +24,5 @@ Next time you launch CMD it'll be fine!
 ![after fix applied ](https://raw.githubusercontent.com/FandomGold/Guides/main/Images/specialchars_issue_fixed.png)
 
 _thanks for this fix go to fangofan#2691 and Sushi+TMC#9835 for reporting and finding posting the solution !_
+
 _join us on [join Discord](https://discord.gg/RbbTvPqZ55)_
