@@ -2,7 +2,7 @@
 
 _thanks for this fix go to fangofan#2691 and Sushi+TMC#9835 for reporting and finding/posting  the solution !_
 
-_join us on [join Discord](https://discord.gg/RbbTvPqZ55)_
+_join us in [Discord](https://discord.gg/RbbTvPqZ55)_
 
 Windows CLI does not showup  correct special chars like:
 
@@ -25,4 +25,4 @@ Next time you launch CMD it'll be fine!
 
 _thanks for this fix go to fangofan#2691 and Sushi+TMC#9835 for reporting and finding/posting the solution !_
 
-_join us on [join Discord](https://discord.gg/RbbTvPqZ55)_
+_join us in [Discord](https://discord.gg/RbbTvPqZ55)_
