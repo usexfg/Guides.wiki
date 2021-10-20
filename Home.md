@@ -1,3 +1,3 @@
 Welcome to the Guides wiki!
 
-Tutorials and Info pertaining to Fandom Gold Society
+Tutorials and docs pertaining to Fandom Gold Society
