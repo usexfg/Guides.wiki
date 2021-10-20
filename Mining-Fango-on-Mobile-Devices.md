@@ -114,3 +114,25 @@ _( _wrote by absdroid#9040 , oct 2021 ,  [join Discord](https://discord.gg/RbbTv
 
 
 _wrote by absdroid#9040 , oct 2021 ,  [join Discord](https://discord.gg/RbbTvPqZ55)_
+
+===================================================
+
+### Alternative instructions
+Additional mobile mining instructions written by HighVoltage_557 [join Discord](https://discord.gg/RbbTvPqZ55)
+
+Requirements: Install termux terminal emulator or similar like userland. Fdroid version recommended.
+
+1) To compile xmrig on your android device, use the following commands:
+```
+cd
+apt update && apt upgrade
+apt install git proot cmake nano
+git clone https://github.com/xmrig/xmrig.git
+cd xmrig && mkdir build && cd build
+cmake -DWITH_HWLOC=OFF ..
+make
+```
+2) To start mining type the following command:
+```
+cd && cd xmrig/build && ./xmrig -a cn/2 -o crypto.su:3010 -u Address -p WorkerName  
+```
