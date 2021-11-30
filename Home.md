@@ -3,3 +3,4 @@ Welcome to the Guides wiki!
 Tutorials and guides pertaining to Fango : 
 
 * ### [Mining Fango on mobile devices](https://github.com/FandomGold/Guides/wiki/Mining-Fango-on-Mobile-Devices)
+* ### [Fix Windows CMD colors for Fango CLI suite](https://github.com/FandomGold/Guides/wiki/Issue-on-Windows-CLI-%7C-CMD-not-showing-up-correct)
