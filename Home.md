@@ -6,3 +6,4 @@ Tutorials and guides pertaining to Fango :
 * ### [Fix Windows CMD colors for Fango CLI suite](https://github.com/FandomGold/Guides/wiki/Issue-on-Windows-CLI-%7C-CMD-not-showing-up-correct)
 * ### [Running Fango in Docker or Podman](https://github.com/FandomGold/Guides/wiki/Run-Fango-in-Docker-or-Podman-environment)
 * ### [Fango RPC Wallet guide](https://github.com/FandomGold/Guides/wiki/Fango-RPC-Wallet)
+* ### [Fango RPC Wallet API methods](https://github.com/FandomGold/Guides/wiki/RPC-wallet-API-methods)
