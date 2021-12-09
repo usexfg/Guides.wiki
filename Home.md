@@ -1,4 +1,5 @@
 Welcome to the Guides wiki!
+![The Long Night Is Coming](https://raw.githubusercontent.com/fandomgold/fango-wallet/master/src/images/splash.png)
 
 Tutorials and guides pertaining to Fango : 
 
