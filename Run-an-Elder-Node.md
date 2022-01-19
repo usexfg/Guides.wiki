@@ -1,8 +1,8 @@
-## Your Fango daemon is programmed to easily function as a network **Service-Node**. 
- This can be done when launching ``fangod`` just by enabling the daemon flag of
+#### Your Fango daemon is programmed to easily function as a network **Service-Node**. 
+#### This can be done when launching ``fangod`` just by enabling the daemon flag of
 
 **``--fee-address=``**
- along with a Fango address where you wish to have your future earnings sent.
+ along with a Fango address where you wish to have your earnings sent.
 
 
 ***
