@@ -1,15 +1,15 @@
-On this page you will find descriptions for Fango RPC Wallet API methods.
-Fango RPC Wallet is an HTTP server which provides JSON 2.0 RPC interface for XFG payment operations, as well as address management. Each method has it's own page that can be found by clicking on that method. 
+On this page you will find descriptions for Fuego RPC Wallet API methods.
+Fuego RPC Wallet is an HTTP server which provides JSON 2.0 RPC interface for XFG payment operations, as well as address management. Each method has it's own page that can be found by clicking on that method. 
 
-More on how to '''start''' and '''operate''' Fango RPC Wallet can be found at: [[Fango RPC Wallet]]
+More on how to '''start''' and '''operate''' Fuego RPC Wallet can be found at: [[Fuego RPC Wallet]]
 
-To make a JSON PRC request to your Fango RPC Wallet you should use POST request that looks like this: 
+To make a JSON PRC request to your Fuego RPC Wallet you should use POST request that looks like this: 
 ```
  http://<service address>:<service port>/json_rpc
 ```
 Where: 
-* &lt;service address&gt; is an IP of Fango RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
-* &lt;service port&gt; is Fango RPC Wallet port, by default it is binded to 18180 port, but it can be manually bound to any port you want, read more about this 
+* &lt;service address&gt; is an IP of Fuego RPC Wallet, if RPC Wallet is located on local machine it is either 127.0.0.1 or localhost,
+* &lt;service port&gt; is Fuego RPC Wallet port, by default it is binded to 18180 port, but it can be manually bound to any port you want, read more about this 
 
 
 ==reset==
