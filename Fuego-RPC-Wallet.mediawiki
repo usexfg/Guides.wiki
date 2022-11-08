@@ -30,7 +30,7 @@ There are two ways to start Fuego RPC Wallet:
 
 ===Start with a remote connection to daemon===
 
-Remote connection allows you to bind your Fango RPC Wallet to a remote Fuego daemon (fuegod). Such type of a connection allows Fuego RPC Wallet to run on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
+Remote connection allows you to bind your Fuego RPC Wallet to a remote Fuego daemon (fuegod). Such type of a connection allows Fuego RPC Wallet to run on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
 
 * For local daemons use localhost or 127.0.0.1 as an IP address.
 * For remote daemons specify the remote daemon's IP address.
@@ -49,7 +49,7 @@ Note: Fuego RPC Wallet will still provide some functionality even if Daemon serv
 
 You can also start Fuego RPC Wallet with an in-process node. This allows you to start RPC Wallet out-of-box with no external daemon required. You will get a fully functional node for Fuego network inside Fuego RPC Wallet. You don't have to download or install anything besides Fuego RPC Wallet. This approach will help reduce the overheads required for infrastructure maintenance.
 
-Use the following command to start Fango RPC Wallet with an in-process node
+Use the following command to start Fuego RPC Wallet with an in-process node
 
  $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --local
 
@@ -63,7 +63,7 @@ To get help on available options run:
 
  $ ./walletd -h
 
-Please note, Fango RPC Wallet config file may consist only of these options:
+Please note, Fuego RPC Wallet config file may consist only of these options:
 
 {| cellspacing="0" cellpadding="5" border="1"
 ! Option
@@ -87,7 +87,7 @@ Please note, Fango RPC Wallet config file may consist only of these options:
 | --daemon-address= 127.0.0.1
 |- 
 | dæmon-port
-| Fuego dæmon (fuegod) port for remote connection. Default Fango dæmon port is 18180
+| Fuego dæmon (fuegod) port for remote connection. Default Fuego dæmon port is 18180
 | daemon-port = 18180
 | --daemon-port=18180
 |-
@@ -117,12 +117,12 @@ Please note, Fango RPC Wallet config file may consist only of these options:
 | --log-level=2
 |-
 | testnet
-| Allows you to run Fango RPC Wallet in testnet. 
+| Allows you to run Fuego RPC Wallet in testnet. 
 | testnet = no
 | --testnet=no
 |-
 | local
-| Option that allows you to start Fango RPC Wallet as an in-process node
+| Option that allows you to start Fuego RPC Wallet as an in-process node
 | local = true
 | --local
 |}
