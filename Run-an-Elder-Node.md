@@ -27,4 +27,4 @@ This will allow your node to help process transactions for other users* whom nee
 
 <sup>(*Nodes are chosen either directly by sender using the custom node field within fuego-wallet; or will otherwise be chosen @ random if no specific node is selected)</sup>
 
-Make sure to add your Elder Node to the list of remote nodes [here](https://github.com/usexfg/service-node-list) so your node is listed as an option for remote-mode users in Fuego GUI wallets.
+Make sure to add your Elder Node to the list of remote nodes [here](https://github.com/usexfg/Elder-Nodes) so your node is listed as an option for remote-mode users in Fuego GUI wallets.
