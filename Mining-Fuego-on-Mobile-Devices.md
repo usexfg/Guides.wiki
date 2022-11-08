@@ -1,9 +1,9 @@
-# Guide for Mining Fango on mobile Devices 
+# Guide for Mining Fuego on mobile Devices 
 _( _wrote by absdroid#9040 , oct 2021 ,  [join Discord](https://discord.gg/RbbTvPqZ55)_ )_
 
 **Platform:** Android only, preferably with an ARM processor, anything upto 5 years (and older should work). I have been using a device that is 5 years old.
 
-**Rationale:** Give life to those old devices in your cupboard and earn some Fango in the process!
+**Rationale:** Give life to those old devices in your cupboard and earn some Fuego in the process!
 
 **Root required:** No
 
