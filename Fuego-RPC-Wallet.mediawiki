@@ -22,7 +22,7 @@ where:
 
 Note: if '''`<mycontainer>`''' exists Fuego RPC Wallet will show a notification asking you to provide a different name.
 
-If the operation was successful you will get a corresponding message with your new XFG address. At the same time Fango RPC Wallet will save your container on the local disk (in the same folder where Fango RPC Wallet is located) and shut down.
+If the operation was successful you will get a corresponding message with your new XFG address. At the same time Fuego RPC Wallet will save your container on the local disk (in the same folder where Fuego RPC Wallet is located) and shut down.
 
 ==Start Fuego RPC Wallet== 
 
@@ -107,7 +107,7 @@ Please note, Fuego RPC Wallet config file may consist only of these options:
 | --log-file=mylog.log
 |- 
 | server-root
-| Working directory that you wish to use for Fango RPC Wallet. Default is current working directory.
+| Working directory that you wish to use for Fuego RPC Wallet. Default is current working directory.
 | server-root = /home/Downloads/RPCWallet
 | --server-root=/home/Downloads/RPCWallet
 |-
@@ -151,9 +151,9 @@ Note: "container-file" and "log-file" options are relative to "server-root". "se
 
 Fuego RPC wallet can be started in both daemon and console modes. 
 
-*  '''Daemon mode''' - Fango RPC Wallet is launched in the background, while you can continue to work with a console window. 
+*  '''Daemon mode''' - Fuego RPC Wallet is launched in the background, while you can continue to work with a console window. 
 
-*  '''Console mode''' - Fango RPC Wallet is launched and prints log messages on the screen.
+*  '''Console mode''' - Fuego RPC Wallet is launched and prints log messages on the screen.
 
 Fuego RPC wallet starts in console mode by default.
 
