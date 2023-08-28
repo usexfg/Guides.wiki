@@ -217,7 +217,7 @@ Return value example:
 | Yes
 | Valid and existing in this container address
 | string
-| fango27RrSh8Kw3AiQ4H8LNdW59PdPZ5V3o67LAvtaumHMPP68JVkiPhhffFJrrHu2PeFvviWZGfADPAWQNrCHKLebGVZAN7zX2
+| fire27RrSh8Kw3AiQ4H8LNdW59PdPZ5V3o67LAvtaumHMPP68JVkiPhhffFJrrHu2PeFvviWZGfADPAWQNrCHKLebGVZAN7zX2
 |}
 
 
@@ -246,7 +246,7 @@ Input Example:
 ```
  {  
    'params':{  
-      'address':'fango36p6psZdEXvyGCWApeoAa7MXPH4oQxx2ft76AcDNg3bHAssKjnaVY4kqTQFgZ8fEffumNXZhXTKdgn3HhGBWuhmaSkiiiT'
+      'address':'fire36p6psZdEXvyGCWApeoAa7MXPH4oQxx2ft76AcDNg3bHAssKjnaVY4kqTQFgZ8fEffumNXZhXTKdgn3HhGBWuhmaSkiiiT'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -306,8 +306,8 @@ Output example:
    'id':'test',
    'result':{  
       'addresses':[  
-         'fango2JvChZcxB78Ew5161SEPhvfAbxTKfpQw3fdXQixXWQCS427duc67swd2xrPpn52jU4RpZkiJJ2yZg2UeFhufaxPCA6VPrx',
-         'fango51BrBVBVMb5xPszyfEEgEKGx1gzH1BpDcUBpqK1dn2dYd8WFqh9ra5bbrms5YQXqiGxScQdQheTAZA4ELPX3B7km9NqPtU'
+         'fire2JvChZcxB78Ew5161SEPhvfAbxTKfpQw3fdXQixXWQCS427duc67swd2xrPpn52jU4RpZkiJJ2yZg2UeFhufaxPCA6VPrx',
+         'fire51BrBVBVMb5xPszyfEEgEKGx1gzH1BpDcUBpqK1dn2dYd8WFqh9ra5bbrms5YQXqiGxScQdQheTAZA4ELPX3B7km9NqPtU'
       ]
    }
  }
@@ -362,7 +362,7 @@ Output:
 | address
 | Created address
 | string
-| fango7oWDRv4waakZWpW7deoJoyjafhZZRgUoynV9gdthDiGQHvFvmaCwiuw1GqyrUc3GZQCxHMhchGsimwtWe7ERZ8LrtKrTJm
+| fire7oWDRv4waakZWpW7deoJoyjafhZZRgUoynV9gdthDiGQHvFvmaCwiuw1GqyrUc3GZQCxHMhchGsimwtWe7ERZ8LrtKrTJm
 |}
 
 
@@ -382,7 +382,7 @@ Output value example:
    'jsonrpc':'2.0',
    'id':'test',
    'result':{  
-      'address':'fango6v1ok7GS5aLHu3qAw9QK2LfhmTTS11d72uT2dhrg53q5LJMudW23gWTFGzVBsLdG3Sxa8S77NMQfnTvq8kMeEBEcq27DQg'
+      'address':'fire6v1ok7GS5aLHu3qAw9QK2LfhmTTS11d72uT2dhrg53q5LJMudW23gWTFGzVBsLdG3Sxa8S77NMQfnTvq8kMeEBEcq27DQg'
    }
  }
 ```
@@ -405,7 +405,7 @@ Input:
 | align="center" | Yes
 | An address to be deleted.
 | align="center" | string
-| fango6v1ok7GS5aLHu3qAw9QK2LfhmTTS11d72uT2dhrg53q5LJMudW23gWTFGzVBsLdG3Sxa8S77NMQfnTvq8kMeEBEcq27DQg
+| fire6v1ok7GS5aLHu3qAw9QK2LfhmTTS11d72uT2dhrg53q5LJMudW23gWTFGzVBsLdG3Sxa8S77NMQfnTvq8kMeEBEcq27DQg
 |}
 
 
@@ -418,7 +418,7 @@ Input example:
 ```
  {  
    'params':{  
-      'address':'fango8NuiUafbBbuhG4HMkJVtp9oYVsQh8P4KZxvYqgLNZPx7T61QYa3YbBM1QsaHSgbZbjq3DYG4ME7w9W5jSJiG3bm1UQApeV'
+      'address':'fire8NuiUafbBbuhG4HMkJVtp9oYVsQh8P4KZxvYqgLNZPx7T61QYa3YbBM1QsaHSgbZbjq3DYG4ME7w9W5jSJiG3bm1UQApeV'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -456,7 +456,7 @@ Input:
 | align="center" | No
 | Valid and existing address in this particular wallet
 | align="center" | string
-| align="center" | fango6rC5YuPXLy8UYLhwuQhRUXYLf94aHMrMLjM1Dmf5LupiQzUXoPZBM3cWDmdpbDQgKphaY6yhFvW2AFiXgg3WWeHPS4gCyk
+| align="center" | fire6rC5YuPXLy8UYLhwuQhRUXYLf94aHMrMLjM1Dmf5LupiQzUXoPZBM3cWDmdpbDQgKphaY6yhFvW2AFiXgg3WWeHPS4gCyk
 |}
 
 
@@ -484,7 +484,7 @@ Input example:
 ```
  {  
    'params':{  
-      'address':'fango5Xixe5Ldwu8jTDDBdiqVj6dzC9GhL5hc35CbfkpiMTetKyPxFd6xNcbMedHC63bZ7YuQPmiq19BQR3J2w3Se83NEViGtDM'
+      'address':'fire5Xixe5Ldwu8jTDDBdiqVj6dzC9GhL5hc35CbfkpiMTetKyPxFd6xNcbMedHC63bZ7YuQPmiq19BQR3J2w3Se83NEViGtDM'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -603,7 +603,7 @@ Input:
 | align="center" | No
 | Array of strings, where each string is an address
 | align="center" | array
-| align="center" | fango5B538zh59Mn5T11D8gjtWaZj47H8Q6VapCxrsYAZwxu3Bdp4EkJFJkNtrxr2tALBv8gNannsLz5z8TRjnKoh8AwB4hq5U5
+| align="center" | fire5B538zh59Mn5T11D8gjtWaZj47H8Q6VapCxrsYAZwxu3Bdp4EkJFJkNtrxr2tALBv8gNannsLz5z8TRjnKoh8AwB4hq5U5
 |-
 | align="center" | blockHash
 | align="center" | '''Only one of these parameters (blockHash or firstBlockIndex) is allowed.''' 
@@ -661,7 +661,7 @@ Input example:
       'blockCount':100,
       'firstBlockIndex':0,
       'addresses':[  
-         'fango228gf9PRbrs4ziynt8Rywtm1UWSmBL5yeQSfv6dYrfwBeQdj8hagdDGnAx8w8QHPzgrFs5dwXsHrX3993jrFf2matTAMFM'
+         'fire228gf9PRbrs4ziynt8Rywtm1UWSmBL5yeQSfv6dYrfwBeQdj8hagdDGnAx8w8QHPzgrFs5dwXsHrX3993jrFf2matTAMFM'
       ]
    },
    'jsonrpc':'2.0',
@@ -779,9 +779,9 @@ Input example:
       'blockCount':1000,
       'firstBlockIndex':1,
       'addresses':[  
-         'fango228gf9PRbrs4ziynt8Rywtm1UWSmBL5yeQSfv6dYrfwBeQdj8hagdDGnAx8w8QHPzgrFs5dwXsHrX3993jrFf2matTAMFM',
-         'fango6BSUpyGKWMm1C4Kkh64Xeas99AmaVSpdsjVTXQmS9xs1XWzRWGAHSF9kJvCZdSc2RndcLaBnNNUNiTyfMFCbunkKDNguaN',
-         'fango2SUWSvMo5fkfUoryYUiCnnCDeKnsAweodZEPMGoNypiQLhVFML6AUAex3hA25ahZ94PmTJdVLyxAv5zvgGBaqmCbowtD7M'
+         'fire228gf9PRbrs4ziynt8Rywtm1UWSmBL5yeQSfv6dYrfwBeQdj8hagdDGnAx8w8QHPzgrFs5dwXsHrX3993jrFf2matTAMFM',
+         'fire6BSUpyGKWMm1C4Kkh64Xeas99AmaVSpdsjVTXQmS9xs1XWzRWGAHSF9kJvCZdSc2RndcLaBnNNUNiTyfMFCbunkKDNguaN',
+         'fire2SUWSvMo5fkfUoryYUiCnnCDeKnsAweodZEPMGoNypiQLhVFML6AUAex3hA25ahZ94PmTJdVLyxAv5zvgGBaqmCbowtD7M'
       ],
       paymentId:'somePaymentId'
    },
@@ -813,7 +813,7 @@ Output example:
                      {  
                         'amount':70368475742208,
                         'type':0,
-                        'address':'fango228gf9PRbrs4ziynt8Rywtm1UWSmBL5yeQSfv6dYrfwBeQdj8hagdDGnAx8w8QHPzgrFs5dwXsHrX3993jrFf2matTAMFM'
+                        'address':'fire228gf9PRbrs4ziynt8Rywtm1UWSmBL5yeQSfv6dYrfwBeQdj8hagdDGnAx8w8QHPzgrFs5dwXsHrX3993jrFf2matTAMFM'
                      }
                   ],
                   'paymentId':'',
@@ -837,7 +837,7 @@ Output example:
                      {  
                         'amount':70368207307776,
                         'type':0,
-                        'address':'fango2SUWSvMo5fkfUoryYUiCnnCDeKnsAweodZEPMGoNypiQLhVFML6AUAex3hA25ahZ94PmTJdVLyxAv5zvgGBaqmCbowtD7M'
+                        'address':'fire2SUWSvMo5fkfUoryYUiCnnCDeKnsAweodZEPMGoNypiQLhVFML6AUAex3hA25ahZ94PmTJdVLyxAv5zvgGBaqmCbowtD7M'
                      }
                   ],
                   'paymentId':'',
@@ -898,9 +898,9 @@ Input example:
  {  
    'params':{  
       'addresses':[  
-         'fango3ExTnYFsWB72NnoFb3P9BiZYNkGfWq1usKmZoCeegiyU4GkMb1fPPkU48HkEB6oqn3Yxy1ZGFV7wHsrR8VwbM6EDT5qxND',
-         'fango6GVTgsDHSNtkbPMAHGaSTD7FsMQ4UU3BBE5miiCAgXGXu1NFCC53bLwh387YBKy1sfqp9m7z5cxvXCdF5iCaKFvZFYkJwZ',
-         'fango3SYhbMXdRJj2BZSCJK2LpqgJBr8G55BZod5jBymXJvd5msb4CJjQatSqbZtdAFM3M4w4Fi3YTbJnoyoVBXz3RiGZuNfe7x'
+         'fire3ExTnYFsWB72NnoFb3P9BiZYNkGfWq1usKmZoCeegiyU4GkMb1fPPkU48HkEB6oqn3Yxy1ZGFV7wHsrR8VwbM6EDT5qxND',
+         'fire6GVTgsDHSNtkbPMAHGaSTD7FsMQ4UU3BBE5miiCAgXGXu1NFCC53bLwh387YBKy1sfqp9m7z5cxvXCdF5iCaKFvZFYkJwZ',
+         'fire3SYhbMXdRJj2BZSCJK2LpqgJBr8G55BZod5jBymXJvd5msb4CJjQatSqbZtdAFM3M4w4Fi3YTbJnoyoVBXz3RiGZuNfe7x'
       ]
    },
    'jsonrpc':'2.0',
@@ -1005,17 +1005,17 @@ Output example:
             {  
                'amount':123456,
                'type':0,
-               'address':'fango3ExTnYFsWB72NnoFb3P9BiZYNkGfWq1usKmZoCeegiyU4GkMb1fPPkU48HkEB6oqn3Yxy1ZGFV7wHsrR8VwbM6EDT5qxND'
+               'address':'fire3ExTnYFsWB72NnoFb3P9BiZYNkGfWq1usKmZoCeegiyU4GkMb1fPPkU48HkEB6oqn3Yxy1ZGFV7wHsrR8VwbM6EDT5qxND'
             },
             {  
                'amount':234567,
                'type':0,
-               'address':'fango6GVTgsDHSNtkbPMAHGaSTD7FsMQ4UU3BBE5miiCAgXGXu1NFCC53bLwh387YBKy1sfqp9m7z5cxvXCdF5iCaKFvZFYkJwZ'
+               'address':'fire6GVTgsDHSNtkbPMAHGaSTD7FsMQ4UU3BBE5miiCAgXGXu1NFCC53bLwh387YBKy1sfqp9m7z5cxvXCdF5iCaKFvZFYkJwZ'
             },
             {  
                'amount':345678,
                'type':0,
-               'address':'fango3SYhbMXdRJj2BZSCJK2LpqgJBr8G55BZod5jBymXJvd5msb4CJjQatSqbZtdAFM3M4w4Fi3YTbJnoyoVBXz3RiGZuNfe7x'
+               'address':'fire3SYhbMXdRJj2BZSCJK2LpqgJBr8G55BZod5jBymXJvd5msb4CJjQatSqbZtdAFM3M4w4Fi3YTbJnoyoVBXz3RiGZuNfe7x'
             }
          ],
          'paymentId':'',
@@ -1051,13 +1051,13 @@ Input:
 * amount - int64
 | align="center" | array
 | "amount": 10000000000, 
-"address": "fango6RmFPRFGuvcedreLqbLZP1QrQ7xja22mMCgPG559kkQMZXT6rFfFrEdmSmQkyBgyAa5Jkdq37qBrknUapMEMEPHaPp1mB8"
+"address": "fire6RmFPRFGuvcedreLqbLZP1QrQ7xja22mMCgPG559kkQMZXT6rFfFrEdmSmQkyBgyAa5Jkdq37qBrknUapMEMEPHaPp1mB8"
 |-
 | align="center" | fee
 | align="center" | Yes
-| Transaction fee. Minimum fee for transactions on the Fango network is 0.08 XFG (or 800k 0rbs). This parameter should be specified in minimal available XFG units. For example, if your fee is 0.08 XFG, you should pass it as 800000
+| Transaction fee. Minimum fee for transactions on the Fuego network is 0.008 XFG (or 80k 0rbs). This parameter should be specified in minimal available XFG units. For example, if your fee is 0.008 XFG, you should pass it as 80000
 | align="center" | uint64
-| align="center" | 800000
+| align="center" | 80000
 |- 
 | align="center" | unlockTime
 | align="center" | No
@@ -1067,7 +1067,7 @@ Input:
 |- 
 | align="center" | anonymity
 | align="center" | Yes
-| Privacy level (a discrete number from 1 to 18). Level 6 and higher is recommended.
+| Privacy level (a discrete number from 3 to 18). Level 2 is default for all transacations.
 | align="center" | uint64
 | align="center" | 6
 |- 
@@ -1087,7 +1087,7 @@ Input:
 | align="center" | No
 | align="center" | Valid and existing in this container address. 
 | align="center" | string
-| align="center" | fango7XntHufTzKoh8H1Uc7PANHtPzZnFTgpSQA7JKzB3rxYwVAKmMDPRHpDJkMS2yeihMzaDbFVgBsGESsymFZaCbhMAT6D34u
+| align="center" | fire7XntHufTzKoh8H1Uc7PANHtPzZnFTgpSQA7JKzB3rxYwVAKmMDPRHpDJkMS2yeihMzaDbFVgBsGESsymFZaCbhMAT6D34u
 |}
 
 Note: if container contains only 1 address, '''changeAddress''' field can be left empty and the change is going to be sent to this address
@@ -1118,29 +1118,29 @@ Input Example:
  {  
    'params':{  
       'anonymity':0,
-      'fee':800000,
+      'fee':80000,
       'unlockTime':0,
       'paymentId':'somePaymentId',
       'addresses':[  
-         'fango7NCdThZ6pWmAfYeQx5P4NUK3wTtDDkhsr9A5HKNFY1o5rpoVanRKram7CH3pxUcXQBP52bEWgkHvSfejcWZR2pzSKXrGX6',
-         'fango6umiSE3ZL3mJvAbttBqFtaCECaH3Rd4uRfh2hhHimPoVqrfwAXRCCWHg1AJqSD7paNh8xY34Q34Kk7ZX8M8X5df4DKFpG9',
-         'fango7SBHtD1zs7DfjbpgaNeNid1zntAuH6C8ELWaH7AWWUu8uAdrC55W4N1Lga2od19fmRsnBduFP5pKm5RyADwKazcd7dHTLL'
+         'fire7NCdThZ6pWmAfYeQx5P4NUK3wTtDDkhsr9A5HKNFY1o5rpoVanRKram7CH3pxUcXQBP52bEWgkHvSfejcWZR2pzSKXrGX6',
+         'fire6umiSE3ZL3mJvAbttBqFtaCECaH3Rd4uRfh2hhHimPoVqrfwAXRCCWHg1AJqSD7paNh8xY34Q34Kk7ZX8M8X5df4DKFpG9',
+         'fire7SBHtD1zs7DfjbpgaNeNid1zntAuH6C8ELWaH7AWWUu8uAdrC55W4N1Lga2od19fmRsnBduFP5pKm5RyADwKazcd7dHTLL'
       ],
       'transfers':[  
          {  
             'amount':123456,
-            'address':'fango3W8fv6HETUm6ubsk77cfSoBHGw8NZ8unfv2ceLANqEFauqUXDaSvnEabGuaJ2YJt6GDFpzNR5qcErvAVdW665bzdh7mEuo'
+            'address':'fire3W8fv6HETUm6ubsk77cfSoBHGw8NZ8unfv2ceLANqEFauqUXDaSvnEabGuaJ2YJt6GDFpzNR5qcErvAVdW665bzdh7mEuo'
          },
          {  
             'amount':234567,
-            'address':'fango7vdfvtV7cEgPNSeE85g3NkNSyrxJFbH1oQmuwMLYoxCkw26BsHGYgP4i98hGd4aVqZo2itFthbx7HpS1ZYLQsL62YdEZS8'
+            'address':'fire7vdfvtV7cEgPNSeE85g3NkNSyrxJFbH1oQmuwMLYoxCkw26BsHGYgP4i98hGd4aVqZo2itFthbx7HpS1ZYLQsL62YdEZS8'
          },
          {  
             'amount':345678,
-            'address':'fango2pezdh7qrkMd5QAfAD3BoY4mkAZcFgqWnum3eUzEroMoTJEsyxQpynXSsVNCZ1A67YpEF7yUAvuTvD37VorCVDqBwDHzwg'
+            'address':'fire2pezdh7qrkMd5QAfAD3BoY4mkAZcFgqWnum3eUzEroMoTJEsyxQpynXSsVNCZ1A67YpEF7yUAvuTvD37VorCVDqBwDHzwg'
          }
       ],
-      'changeAddress':'fango7NCdThZ6pWmAfYeQx5P4NUK3wTtDDkhsr9A5HKNFY1o5rpoVanRKram7CH3pxUcXQBP52bEWgkHvSfejcWZR2pzSKXrGX6'
+      'changeAddress':'fire7NCdThZ6pWmAfYeQx5P4NUK3wTtDDkhsr9A5HKNFY1o5rpoVanRKram7CH3pxUcXQBP52bEWgkHvSfejcWZR2pzSKXrGX6'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -1214,9 +1214,9 @@ Input example:
    'params':{  
       'threshold':1000000,
       'addresses':[  
-         'fango6TSbGfKwvVUpLcAHoSsLyyfJP94XNygNZJCZbTpLERk6tgzVdJ5VGXXrmtEvSiGUpnsHEATj9e8fJ27F2h4BWG6QzQvkn2',
-         'fango7uoFj33TQMVjEGDQu24dfsWytrQBSoAuHuQXKENcos5XdBu2j1Pc2cBEEpARRidrgmzBz9vXEYJAMEozx4LFKNDFMkaDsQ',
-         'fango7GaunrcxfWF6v2WYJjYKSXnWzs6EEnSEFrgcvUJj2uZw6AqhKseeNXNkVLRoVXskrCyKynL8H4PYbeGkXbGEzoMS3xhVuk'
+         'fire6TSbGfKwvVUpLcAHoSsLyyfJP94XNygNZJCZbTpLERk6tgzVdJ5VGXXrmtEvSiGUpnsHEATj9e8fJ27F2h4BWG6QzQvkn2',
+         'fire7uoFj33TQMVjEGDQu24dfsWytrQBSoAuHuQXKENcos5XdBu2j1Pc2cBEEpARRidrgmzBz9vXEYJAMEozx4LFKNDFMkaDsQ',
+         'fire7GaunrcxfWF6v2WYJjYKSXnWzs6EEnSEFrgcvUJj2uZw6AqhKseeNXNkVLRoVXskrCyKynL8H4PYbeGkXbGEzoMS3xhVuk'
       ]
    },
    'jsonrpc':'2.0',
@@ -1260,7 +1260,7 @@ Input:
 |- 
 | align="center" | anonymity
 | align="center" | Yes
-| Privacy level (a discrete number from 1 to infinity). Level 6 and higher is recommended.
+| Privacy level (a discrete number from 3 to 18). Level 2 is default for all transactions.
 | align="center" | uint64
 | align="center" | 6
 |-
@@ -1274,7 +1274,7 @@ Input:
 | align="center" | No
 | An address that the optimized funds will be sent to. Valid and existing in this container address. 
 | align="center" | string
-| align="center" | fango7GaunrcxfWF6v2WYJjYKSXnWzs6EEnSEFrgcvUJj2uZw6AqhKseeNXNkVLRoVXskrCyKynL8H4PYbeGkXbGEzoMS3xhVuk
+| align="center" | fire7GaunrcxfWF6v2WYJjYKSXnWzs6EEnSEFrgcvUJj2uZw6AqhKseeNXNkVLRoVXskrCyKynL8H4PYbeGkXbGEzoMS3xhVuk
 |}
 
 Note: if container contains only 1 address, '''destinationAddress''' field can be left empty and the funds are going to be sent to this address.
@@ -1305,13 +1305,13 @@ Input Example:
  {  
    'params':{  
       'anonymity':6,
-      'threshold':800000,
+      'threshold':80000,
       'addresses':[  
-         'fango5yCpXR9LAD1Ci4L2tQdLWZZPALxeETwiBkMWWwcPUm5wvwa5UCWTr42nzgh8F3uQdcLgVJVBfUKYM6gz6AYLXaMi4akfdT',
-         'fango5cJoAaZ7t9WLE7S3bjMewhxLk28TXwUaQxGZFhMfNHzxF67c2udFLtcTBBUeCV6ggCoLM4zRWTPTmFTi8xqH44nHzKC5YB',
-         'fango5M4VFB2bbXc3naUhYV489Ns2yFMXFy1F3HmsmcBY8Yh2tQqctuiQd96UASLNFbzmXmbQvjK8Zu8ZFKJuKjjFGsVLchM2xv'
+         'fire5yCpXR9LAD1Ci4L2tQdLWZZPALxeETwiBkMWWwcPUm5wvwa5UCWTr42nzgh8F3uQdcLgVJVBfUKYM6gz6AYLXaMi4akfdT',
+         'fire5cJoAaZ7t9WLE7S3bjMewhxLk28TXwUaQxGZFhMfNHzxF67c2udFLtcTBBUeCV6ggCoLM4zRWTPTmFTi8xqH44nHzKC5YB',
+         'fire5M4VFB2bbXc3naUhYV489Ns2yFMXFy1F3HmsmcBY8Yh2tQqctuiQd96UASLNFbzmXmbQvjK8Zu8ZFKJuKjjFGsVLchM2xv'
       ],
-      'destinationAddress':'fango7i2ht2M7TZ9qteotWNSHoaxMheMKXmioRFvvSmqXpwNJszsPxuRMSmgsDRFMNDewEnuZY1ivgzuQqSYa6fk1c5H9gY7edZ'
+      'destinationAddress':'fire7i2ht2M7TZ9qteotWNSHoaxMheMKXmioRFvvSmqXpwNJszsPxuRMSmgsDRFMNDewEnuZY1ivgzuQqSYa6fk1c5H9gY7edZ'
    },
    'jsonrpc':'2.0',
    'id':'test',
@@ -1347,7 +1347,7 @@ Input:
 | align="center" | Yes
 | Address to validate 
 | align="center" | string
-| align="center" | fango7eSRLEbywU7jJN52pM6UM6SpNocyRMBz8jCRJgaY8o7aGx16A8VEz4igfvcYe1KyEGCvcnGu2aj6jjC6Au2VkKtjq2CFBA
+| align="center" | fire7eSRLEbywU7jJN52pM6UM6SpNocyRMBz8jCRJgaY8o7aGx16A8VEz4igfvcYe1KyEGCvcnGu2aj6jjC6Au2VkKtjq2CFBA
 |}
 
 Output: 
@@ -1361,7 +1361,7 @@ Output:
 | address
 | Parsed address. 
 | align="center" | string
-| fango7eSRLEbywU7jJN52pM6UM6SpNocyRMBz8jCRJgaY8o7aGx16A8VEz4igfvcYe1KyEGCvcnGu2aj6jjC6Au2VkKtjq2CFBA
+| fire7eSRLEbywU7jJN52pM6UM6SpNocyRMBz8jCRJgaY8o7aGx16A8VEz4igfvcYe1KyEGCvcnGu2aj6jjC6Au2VkKtjq2CFBA
 |-
 | isvalid
 | whether the address is valid or invalid
@@ -1386,7 +1386,7 @@ Input Example:
  	"jsonrpc":"2.0",
 	"method":"validateAddress",
   	"params":{
- 		"address":"fango5GRpk3jm95jRWgXurZEzguX1nzBFY2Kin7DXJLgXc72Yy4d95EBtMGPcb8x1N9s8rFcwLfQFWg5NMv6vQ4UHWERc5MxmR4"
+ 		"address":"fire5GRpk3jm95jRWgXurZEzguX1nzBFY2Kin7DXJLgXc72Yy4d95EBtMGPcb8x1N9s8rFcwLfQFWg5NMv6vQ4UHWERc5MxmR4"
  	}
  }
 ```
@@ -1396,7 +1396,7 @@ Return value example:
 {
     "jsonrpc": "2.0",
     "result": {
-        "address": "fango5GRpk3jm95jRWgXurZEzguX1nzBFY2Kin7DXJLgXc72Yy4d95EBtMGPcb8x1N9s8rFcwLfQFWg5NMv6vQ4UHWERc5MxmR4",
+        "address": "fire5GRpk3jm95jRWgXurZEzguX1nzBFY2Kin7DXJLgXc72Yy4d95EBtMGPcb8x1N9s8rFcwLfQFWg5NMv6vQ4UHWERc5MxmR4",
         "isvalid": true,
         "spendPublicKey": "84e2198cffa6c5a21df22c99c0c21016c2db7a9eb97926464f0642c9b6fa0dd4",
         "viewPublicKey": "b32a52254114440690698be934ff2e2d643174d4b168542fef981c3d62abc0ec"
