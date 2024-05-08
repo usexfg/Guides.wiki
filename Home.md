@@ -1,6 +1,10 @@
 Welcome to the Guides wiki!
 ![The Long Night Is Coming](https://raw.githubusercontent.com/usexfg/fuego-wallet/master/src/images/splash.png)
 
+
+
+
+
 Tutorials and guides pertaining to Fuego :fire: 
 
 * ### [Setup an XFG Elder Node](https://github.com/usexfg/Guides/wiki/Run-an-Elder-Node)
