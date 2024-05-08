@@ -1,8 +1,10 @@
-Welcome to the Guides wiki!
+
 ![The Long Night Is Coming](https://raw.githubusercontent.com/usexfg/fuego-wallet/master/src/images/splash.png)
 
 
 
+
+Welcome to the Guides wiki!
 
 
 Tutorials and guides pertaining to Fuego :fire: 
