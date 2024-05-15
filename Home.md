@@ -4,10 +4,10 @@
 
 
 
-Welcome to the Guides wiki!
+## Welcome to Fuego guides
 
 
-Tutorials and guides pertaining to Fuego :fire: 
+Tutorials and guides pertaining to Fuego :
 
 * ### [Setup an XFG Elder Node](https://github.com/usexfg/Guides/wiki/Run-an-Elder-Node)
 * ### [Mining Fuego on mobile devices](https://github.com/usexfg/Guides/wiki/Mining-Fuego-on-Mobile-Devices)
