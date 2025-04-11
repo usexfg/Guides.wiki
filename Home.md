@@ -1,6 +1,5 @@
 
-![The Long Night Is Coming](https://raw.githubusercontent.com/usexfg/fuego-wallet/master/src/images/splash.png)
-
+![The Long Night Is Coming](https://raw.githubusercontent.com/usexfg/fuego-data/refs/heads/master/images/guardiansoftheflame.gif)
 
 
 
