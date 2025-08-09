@@ -110,7 +110,7 @@ _( _written by absdroid#9040 , oct 2021 ,  [join Discord](https://discord.gg/Rbb
 
 11) Start mining!
 
-    ./xmrig --algo=cn/2 -o crypto.su:3010 --user=walletaddress 
+    ./xmrig --algo=cn/upx2 -o crypto.su:3010 --user=walletaddress 
 
 
 _wrote by absdroid#9040 , oct 2021 ,  [join Discord](https://discord.gg/RbbTvPqZ55)_
@@ -134,5 +134,5 @@ make
 ```
 2) To start mining type the following command:
 ```
-cd && cd xmrig/build && ./xmrig -a cn/2 -o crypto.su:3010 -u Address -p WorkerName  
+cd && cd xmrig/build && ./xmrig -a cn/upx2 -o crypto.su:3010 -u Address -p WorkerName  
 ```
