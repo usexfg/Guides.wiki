@@ -17,7 +17,7 @@ _such as..._
 
 ***
 
-This will allow your node to help process transactions for other users* whom need only make single transactions without the bother of downloading and hosting the full blockchain history.  Elder Nodes therefore provide a service to any network wallets which prefer speed & ease-of-use, over need to store the entire Fuego blockchain on their machine.
+This will allow your node to help process transactions for other users* that wish to only make single transactions without additional steps of downloading and hosting the full Fuego blockchain history.  Elder Nodes therefore provide a service of convenience to any network wallets which prefer speed & ease-of-use over need to store the entire Fuego blockchain on their machine.
 
 
 > Elder Node operators earn 0.25% of each transaction for every transaction their node processes.
@@ -27,4 +27,4 @@ This will allow your node to help process transactions for other users* whom nee
 
 <sup>(*Nodes are chosen either directly by sender using the custom node field within fuego-wallet; or will otherwise be chosen @ random if no specific node is selected)</sup>
 
-Make sure to add your Elder Node to the list of remote nodes [here](https://github.com/usexfg/Elder-Nodes) so your node is listed as an option for users in [Fuego GUI wallet](https://github.com/usexfg/fuego-wallet).
+**Make sure to add your Elder Node to the list of remote nodes [here](https://github.com/usexfg/Elder-Nodes) so your node is listed as an option for users in [Fuego GUI wallet](https://github.com/usexfg/fuego-wallet).**
