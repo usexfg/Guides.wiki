@@ -1,4 +1,4 @@
-## 🜂 
+## <sup>🜂 </sup>
 
 
 Tutorials and guides pertaining to Fuego :
