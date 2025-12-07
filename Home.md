@@ -1,9 +1,4 @@
-
-![The Long Night Is Coming](https://github.com/aejontargaryen/relayrepo/blob/master/video_20251204_100238.mp4)
-
-
-
-## Welcome to Fuego guides
+## Welcome to 🜂 guides
 
 
 Tutorials and guides pertaining to Fuego :
