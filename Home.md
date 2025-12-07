@@ -1,4 +1,4 @@
-## Welcome to 🜂 guides
+## 🜂 
 
 
 Tutorials and guides pertaining to Fuego :
